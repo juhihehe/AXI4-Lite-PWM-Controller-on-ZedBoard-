@@ -46,12 +46,12 @@ module tb_pwm_core;
         repeat (3) @(negedge clk);
         rst_n = 1;
 
-        check(10, 3,  3,  1);          // normal
-        check(10, 0,  0,  1);          // always low
-        check(10, 15, 10, 1);          //  always high
-        check(0,  3,  0,  0);          // stays off
+        check(10, 3,  3,  1);      
+        check(10, 0,  0,  1);        
+        check(10, 15, 10, 1);         
+        check(0,  3,  0,  0);         
 
-        @(negedge clk);                // stays off
+        @(negedge clk);               
         period = 10;
         duty   = 3; 
         enable = 0;
